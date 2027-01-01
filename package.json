@@ -10,9 +10,9 @@
     "adm-zip": "0.6.1",
     "pdf-lib": "1.17.1",
     "typescript": "5.9.3",
-    "vite-plus": "1.5.1",
+    "vite-plus": "1.12.0",
     "vitepress": "1.6.4",
-    "vitest": "5.1.0"
+    "vitest": "5.1.2"
   },
   "overrides": {
     "dompurify": "3.5.1",
@@ -25,7 +25,7 @@
       "uuid": "11.1.1"
     },
     "vitepress": {
-      "vite": "6.4.5"
+      "vite": "6.4.6"
     },
     "fast-uri": "3.1.9",
     "ip-address": "10.7.4",
@@ -33,12 +33,19 @@
     "@vivliostyle/cli": {
       "puppeteer-core": "25.18.1"
     },
-    "glob": "14.0.8",
-    "minimatch@>=7.0.0 <11.0.11": "11.0.11",
+    "glob": "15.0.14",
     "cross-spawn": "7.1.2",
     "fast-xml-parser": "5.12.1",
-    "tar": "8.1.5",
-    "ws": "8.23.1",
-    "i18next": "26.3.4"
+    "tar": "8.2.2",
+    "ws": "8.23.4",
+    "i18next": "26.3.4",
+    "minimatch@>=7.0.0 <11.0.25": "11.0.25",
+    "@isaacs/nonrecursive-glob-match": "1.1.15",
+    "js-yaml@4": "4.3.3",
+    "parse5@7": "8.1.1",
+    "postcss-selector-parser@7": "7.1.8",
+    "semver@7": "7.8.6",
+    "vite@>=8.0.0 <8.1.7": "8.1.7",
+    "vite@>=4.0.0 <6.4.6": "6.4.6"
   }
 }
